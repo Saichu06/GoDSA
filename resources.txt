@@ -1,0 +1,6 @@
+resources :
+
+https://github.com/liquidslr/leetcode-company-wise-problems
+https://dsa.apnacollege.in/sheet/dsa-sheet
+https://takeuforward.org/prep-hub/strivers-a2z-dsa-sheet?open=1995
+https://seanprashad.com/leetcode-patterns/
